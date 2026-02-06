@@ -1,0 +1,5 @@
+# Archivos y carpetas a ignorar
+MallaClientes.xlsx
+*.log
+.DS_Store
+Thumbs.db
